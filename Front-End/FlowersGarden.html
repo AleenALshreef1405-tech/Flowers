@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowers Gardens in Saudi Arabia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1>Flowers Gardens in Saudi Arabia</h1>
+    <p class="header-subtitle">Discover the most beautiful rose gardens across the Kingdom</p>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="FlowersInfo.html">Flowers Search</a>
+    <a href="FlowersGarden.html">Flowers Gardens</a>
+    <a href="Feedback.html">Feedback</a>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="FlowersInfo.html" onclick="toggleMenu()">Flowers Search</a>
+    <a href="FlowersGardens.html" onclick="toggleMenu()">Flowers Gardens</a>
+    <a href="Feedback.html" onclick="toggleMenu()">Feedback</a>
+  </div>
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <!-- Filter Section -->
+    <div class="filter-section">
+      <h2>🌹 Choose City</h2>
+      <select class="city-select" id="citySelect" onchange="filterByCity()">
+        <option value="all">All Cities</option>
+        <option value="riyadh">Riyadh</option>
+        <option value="Hail">Hail</option>
+        <option value="Eastern Province">Eastern Province</option>
+        <option value="taif">Taif</option>
+        <option value="abha">Abha</option>
+        <option value="Al-Qassim">Al-Qassim</option>
+      </select>
+    </div>
+
+    <div class="results" id="results">Showing all gardens</div>
+
+    <!-- Gardens Grid -->
+    <div class="gardens-grid" id="gardensGrid"></div>
+
+    <!-- No Results -->
+    <div class="no-results" id="noResults">
+      <div class="no-results-icon">🌺</div>
+      <h2>No gardens found in this city</h2>
+      <p>Try selecting another city</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    FlowersLex © 2025
+  </div>
+
+  <script src="FlowersGarden.js"></script>
+</body>
+</html>
